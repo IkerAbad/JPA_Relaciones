@@ -7,7 +7,7 @@ Práctica de JPA con Hibernate del ciclo de DAM (diciembre de 2022 y mayo de 202
 - Entidades `Usuario`, `Equipo`, `Idioma` y `Ejercicios` con relaciones muchos a muchos (usuario y ejercicios), muchos a uno y uno a muchos (usuario y equipo) y uno a uno (usuario e idioma), con cascadas de borrado y de persistencia.
 - Un DAO genérico (`Dao`) y uno por entidad, con sus interfaces. Las clases concretas solo implementan `find`; crear, actualizar y borrar los aporta el DAO genérico.
 - `App.java` es un programa de prueba.
-- Compila con Java 17 y Maven (subí Lombok a 1.18.30 para poder compilar con un JDK moderno). No lo he ejecutado contra una base de datos real.
+- Compila con Java 17 y Maven (subí Lombok a 1.18.30 para poder compilar con un JDK moderno). No está probado contra una base de datos real.
 
 ## Cómo probarlo
 
@@ -33,7 +33,7 @@ JPA with Hibernate assignment from my DAM vocational course (December 2022 and M
 - `Usuario`, `Equipo`, `Idioma` and `Ejercicios` entities with many-to-many (user and exercises), many-to-one and one-to-many (user and team) and one-to-one (user and language) relationships, with delete and persist cascades.
 - A generic DAO (`Dao`) and one per entity, with their interfaces. The concrete classes only implement `find`; create, update and delete come from the generic DAO.
 - `App.java` is a test program.
-- It builds with Java 17 and Maven (I bumped Lombok to 1.18.30 so it compiles on a modern JDK). I have not run it against a real database.
+- It builds with Java 17 and Maven (I bumped Lombok to 1.18.30 so it compiles on a modern JDK). It has not been tested against a real database.
 
 ## Trying it
 
